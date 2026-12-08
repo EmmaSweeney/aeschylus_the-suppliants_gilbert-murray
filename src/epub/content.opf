@@ -45,9 +45,9 @@
 		<meta property="schema:genre">Drama</meta>
 		<meta id="collection-1" property="belongs-to-collection">Encyclopædia Britannica’s Great Books of the Western World</meta>
 		<meta property="collection-type" refines="#collection-1">set</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="schema:abstract">Fifty women flee to Argos to escape unwanted marriages and ask the king for protection.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;The fifty daughters of Danaus flee Egypt to escape forced marriages to their cousins, the fifty sons of Aegyptus. Seeking refuge in Argos, the women appeal to King Pelasgus for protection. Although Pelasgus sympathizes with their situation, he worries that helping them could lead to war with Egypt. Rather than make the decision on his own, he asks the people of Argos to decide whether the women should be allowed to stay, and the people vote in their favor, granting them protection. When an Egyptian herald arrives demanding that the Danaids be surrendered, the king refuses.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.fadedpage.com/showbook.php?pid=20110811</dc:source>
